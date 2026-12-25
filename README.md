@@ -1,5 +1,7 @@
 ## Consolidation
 
+Phase 17 on the M5, 2026-12-25 12:42 AM CT. Survivor moved from `~/developer/SDRReradiationSpectrumAnalyzer` to `~/SDRReradiationSpectrumAnalyzer`. Master is `21de785b`. GitHub has no `main`; master is this repo's main. One checkout, no worktrees (L1, L3, L4). `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
+
 Phase 16 on the M5, 2026-12-18 6:39 PM CT. Survivor is `~/developer/SDRReradiationSpectrumAnalyzer` on master `92791bd`. GitHub has no `main`; master is this repo's main. One checkout, no worktrees (L1, L3, L4). No lane was removed. `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
 
 The applications are in the SDRReradiation\bin folder with debug and release builds for Windows and Linux.
