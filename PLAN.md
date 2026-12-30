@@ -48,11 +48,24 @@ ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md]
 
 The review row above is retained history from the PLAN.md pull. The done row is the current state after pull #3.
 
+Current work order after pull #3:
+
+| ID | Priority | Title | State (queued / in progress / review / done) | Acceptance (testable) | Branch / PR | Blocked on |
+|---|---|---|---|---|---|---|
+| SDRReradiationSpectrumAnalyzer-W1 | P1 | Keep one checkout ~/SDRReradiationSpectrumAnalyzer, current on master | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | none |
+
 ## 5. Pending work (queue, ordered)
 | Pos | ID | Priority | Title | Why now / depends on |
 |---|---|---|---|---|
 | 1 | SDRReradiationSpectrumAnalyzer-W3 | P3 | Record a Darwin launch path, or keep the Linux binary failure | after PLAN.md is on master |
 | 2 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Keep one checkout ~/SDRReradiationSpectrumAnalyzer, current on master | SDRReradiationSpectrumAnalyzer-W2 |
+
+Current pending work after pull #3, lower priority number first:
+
+| Pos | ID | Priority | Title | Why now / depends on |
+|---|---|---|---|---|
+| 1 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Keep one checkout ~/SDRReradiationSpectrumAnalyzer, current on master | W2 is done |
+| 2 | SDRReradiationSpectrumAnalyzer-W3 | P3 | Record a Darwin launch path, or keep the Linux binary failure | after PLAN.md is on master |
 
 ## 6. Decisions and risks
 - Parallel lanes are retired (one checkout, one task at a time).
