@@ -1,3 +1,11 @@
+# SDRReradiationSpectrumAnalyzer
+
+> SDR reradiation measurement project.
+
+## Consolidation
+
+Phase 24 on the M5, 2026-12-30. This pull request adds `PLAN.md` and the README standard sections. Checkout is `~/SDRReradiationSpectrumAnalyzer`. Master before this branch is `e607b7bb`. GitHub has no `main`; master is this repo's main. The Phase 17 and Phase 16 paragraphs below are retained history; `PLAN.md` is added by this branch. Consolidation links: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/STANDARDS_SSOT.md) (L1), [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md) (L3), [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md) (L4), catalog row [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `SDRReradiationSpectrumAnalyzer`. Plan: [PLAN.md](PLAN.md).
+
 ## Consolidation
 
 Phase 17 on the M5, 2026-12-25 12:42 AM CT. Survivor moved from `~/developer/SDRReradiationSpectrumAnalyzer` to `~/SDRReradiationSpectrumAnalyzer`. Master is `21de785b`. GitHub has no `main`; master is this repo's main. One checkout, no worktrees (L1, L3, L4). `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent. Plan: `~/REPO-CONSOLIDATION-PLAN-2026-12-01-r3.md`. Status: `~/backups/r3/STATUS-r3.md`.
@@ -184,3 +192,61 @@ http://osmocom.org/projects/rtl-sdr/wiki
 The libusb library code is also used to communicate with the device using USB:
 
 https://github.com/libusb/libusb
+
+## Status
+Lifecycle: active. Plan, current work orders, and pending work: [PLAN.md](PLAN.md). GitHub has no `main`. Default branch is `master`.
+
+## Quickstart
+The retained launch instructions above are the documented path. On 2026-12-30, `SDRReradiation/bin/Release_Linux64/launch.sh` failed on this Darwin host with `cannot execute binary file`. The binary is an ELF 64-bit Linux executable. Log: `~/backups/r3/p24-sdrr-launch.txt`. RF use stays RX-only.
+
+```bash
+git clone git@github.com:centexmsp/SDRReradiationSpectrumAnalyzer.git ~/SDRReradiationSpectrumAnalyzer
+cd ~/SDRReradiationSpectrumAnalyzer
+bash SDRReradiation/bin/Release_Linux64/launch.sh
+```
+
+## Layout
+| Path | What lives there |
+|---|---|
+| SDRReradiation/ | analyzer sources and Linux/Windows binaries |
+| GNURadioDeviceFlowgraph/ | GNU Radio flowgraph |
+| COPYING | GNU GPL version 2 |
+| PLAN.md | plan, work orders, pending work |
+
+## Configuration
+Names only: launch arguments `-a`, `-m`, `-f`, `-s`, `-e`, `-c`, `-sr`, `-S`, and `-rg` from the retained usage text. `no-rtl.conf` names the Linux kernel modules to blacklist. Secrets: 1Password CLI per [RUL-S10](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-s10) and [RUL-C100](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-c100); never in argv or env of staff tools.
+
+## Testing
+No test command is declared in this repository. Coverage target: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/STANDARDS_SSOT.md#4-testing-standards) section 4. No GitHub Actions workflows are listed. Hosted Actions stay frozen; local merge evidence applies.
+
+## Security
+This repository has no `SECURITY.md`. Secret handling follows [RUL-S10](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-s10) and [RUL-C100](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-c100). RF use stays RX-only.
+
+## Contributing
+One checkout at `~/SDRReradiationSpectrumAnalyzer`; no worktrees; one task at a time. Branch from `master`, open a small pull request, and wait for review.
+
+## Standards and rules
+- Program SSOT: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/STANDARDS_SSOT.md), [CONSUMER_SSOT_BACKLINK_MINIMUM.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/CONSUMER_SSOT_BACKLINK_MINIMUM.md)
+- One checkout: [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md)
+- Plan and README format: [PROJECT_PLAN_FILE_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/PROJECT_PLAN_FILE_SSOT.md), [README_STANDARD_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/README_STANDARD_SSOT.md)
+- RF lab: [RF_SDR_AND_MULTIMODAL_SENSOR_LAB_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/RF_SDR_AND_MULTIMODAL_SENSOR_LAB_SSOT.md) section 8
+- Rules that bind this repo: [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md): [RUL-S04](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-s04), [RUL-S10](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-s10), [RUL-C100](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-c100), [RUL-C89](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md#rul-c89)
+- Hub catalog row: [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `SDRReradiationSpectrumAnalyzer`
+
+## Related repositories
+Upstream fork parent: [ClintMclean74/SDRReradiationSpectrumAnalyzer](https://github.com/ClintMclean74/SDRReradiationSpectrumAnalyzer).
+
+## License
+GNU General Public License version 2. See [COPYING](COPYING).
+
+## Maintainers
+in81 (owner).
+
+## Docs-lint checklist
+- [ ] Purpose line, status, and quickstart (documented Linux launch failed on Darwin on 2026-12-30)
+- [x] Layout table, config names only, testing, security, contributing
+- [x] Standards and rules block with links
+- [x] PLAN.md exists and is linked
+- [ ] Related repos link back (upstream link is one-way)
+- [x] No secrets
+
