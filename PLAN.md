@@ -44,9 +44,9 @@ ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md]
 |---|---|---|---|---|---|---|
 | SDRReradiationSpectrumAnalyzer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | done | PLAN.md and the README standard sections are on master `f4afc5af` | merged #3 | none |
 | SDRReradiationSpectrumAnalyzer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | review | PLAN.md and the README standard sections are on master | r3/m5/docs-plan-readme | none |
+| SDRReradiationSpectrumAnalyzer-W1 | P1 | Consolidate to one checkout ~/SDRReradiationSpectrumAnalyzer, current on master, lane copies removed | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | SDRReradiationSpectrumAnalyzer-W2 |
 
 The review row above is retained history from the PLAN.md pull. The done row is the current state after pull #3.
-| SDRReradiationSpectrumAnalyzer-W1 | P1 | Consolidate to one checkout ~/SDRReradiationSpectrumAnalyzer, current on master, lane copies removed | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | SDRReradiationSpectrumAnalyzer-W2 |
 
 ## 5. Pending work (queue, ordered)
 | Pos | ID | Priority | Title | Why now / depends on |
