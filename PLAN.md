@@ -31,6 +31,7 @@ SDR reradiation measurement project. The GitHub description is "SDR reradiation 
 - Fork of `ClintMclean74/SDRReradiationSpectrumAnalyzer`. `origin/master` is 5 commits ahead of `upstream/master` and 0 commits behind.
 - Version / last release: version not declared; latest tag none recorded in this checkout.
 - CI: no GitHub Actions workflows are listed. Local merge evidence applies while Actions is frozen.
+- Open PRs: this STEP DOCS pull request is the current docs update. The earlier PLAN.md and README pull request is merged.
 - Open PRs: this PLAN.md and README pull request adds these files; after merge, open pull requests are none unless a later pull is opened.
 - Local-only work on the M5: 0 commits on no remote, 0 stashes.
 - Documented launch `SDRReradiation/bin/Release_Linux64/launch.sh` failed on 2026-12-30 on this Darwin host with `cannot execute binary file`. The binary is an ELF 64-bit Linux executable. Log: `~/backups/r3/p24-sdrr-launch.txt`.
@@ -43,6 +44,8 @@ ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md]
 |---|---|---|---|---|---|---|
 | SDRReradiationSpectrumAnalyzer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | done | PLAN.md and the README standard sections are on master `f4afc5af` | merged #3 | none |
 | SDRReradiationSpectrumAnalyzer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | review | PLAN.md and the README standard sections are on master | r3/m5/docs-plan-readme | none |
+
+The review row above is retained history from the PLAN.md pull. The done row is the current state after pull #3.
 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Consolidate to one checkout ~/SDRReradiationSpectrumAnalyzer, current on master, lane copies removed | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | SDRReradiationSpectrumAnalyzer-W2 |
 
 ## 5. Pending work (queue, ordered)
