@@ -24,6 +24,7 @@ SDR reradiation measurement project. The GitHub description is "SDR reradiation 
 - Docs: [README.md](README.md), [AGENTS.md](AGENTS.md), [COPYING](COPYING). `CHANGELOG.md`, `SECURITY.md`, `wiki/ROADMAP.md`, and `wiki/HANDOFF.md` are absent.
 
 ## 3. Current status
+- 2026-12-30 7:14 AM CT: pull #3 merged at `f4afc5af`. PLAN.md and the README standard sections are on master. Checkout `~/SDRReradiationSpectrumAnalyzer` equals GitHub master. SDRReradiationSpectrumAnalyzer-W2 is done.
 - 2026-12-30: this pull request adds PLAN.md and the README standard sections.
 - Master head before this plan: `e607b7bb`. After this pull request merges, `~/SDRReradiationSpectrumAnalyzer` on master carries this file.
 - GitHub has no `main`. `r3_prep` printed STOP because it cannot switch to main. This repo uses master as its default branch.
@@ -40,6 +41,7 @@ ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md]
 
 | ID | Priority | Title | State (queued / in progress / review / done) | Acceptance (testable) | Branch / PR | Blocked on |
 |---|---|---|---|---|---|---|
+| SDRReradiationSpectrumAnalyzer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | done | PLAN.md and the README standard sections are on master `f4afc5af` | merged #3 | none |
 | SDRReradiationSpectrumAnalyzer-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | review | PLAN.md and the README standard sections are on master | r3/m5/docs-plan-readme | none |
 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Consolidate to one checkout ~/SDRReradiationSpectrumAnalyzer, current on master, lane copies removed | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | SDRReradiationSpectrumAnalyzer-W2 |
 
@@ -64,6 +66,7 @@ ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md]
 - Renames: none recorded.
 
 ## 8. Change log of this plan
+- 2026-12-30 7:14 AM CT: consolidation phase 24: merged #3; removed none; worktrees left: none. PLAN.md is on master `f4afc5af`.
 - 2026-12-30: created from live repository facts and Appendix B.1 in branch `r3/m5/docs-plan-readme`. The consolidation plan has no Appendix G draft for this repo.
 
 Consolidation links: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/STANDARDS_SSOT.md) (L1), [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md) (L3), [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md) (L4), catalog row [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `SDRReradiationSpectrumAnalyzer`.
