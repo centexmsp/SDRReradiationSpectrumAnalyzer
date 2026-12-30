@@ -37,6 +37,8 @@ SDR reradiation measurement project. The GitHub description is "SDR reradiation 
 - Documented launch `SDRReradiation/bin/Release_Linux64/launch.sh` failed on 2026-12-30 on this Darwin host with `cannot execute binary file`. The binary is an ELF 64-bit Linux executable. Log: `~/backups/r3/p24-sdrr-launch.txt`.
 - License file is `COPYING`, GNU General Public License version 2. There is no `LICENSE` file.
 
+The section 4 table that follows is retained history from the PLAN.md pull. The current work-order table is the later table in this section.
+
 ## 4. Work orders (current)
 ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/STANDARDS_SSOT.md#13-work-ordering-standard-mandatory--2026-10-21) section 13). At most one is in progress.
 
@@ -53,6 +55,8 @@ Current work order after pull #3:
 | ID | Priority | Title | State (queued / in progress / review / done) | Acceptance (testable) | Branch / PR | Blocked on |
 |---|---|---|---|---|---|---|
 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Keep one checkout ~/SDRReradiationSpectrumAnalyzer, current on master | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | none |
+
+The section 5 table that follows is retained history from the PLAN.md pull. The current pending-work table is the later table in this section.
 
 ## 5. Pending work (queue, ordered)
 | Pos | ID | Priority | Title | Why now / depends on |
