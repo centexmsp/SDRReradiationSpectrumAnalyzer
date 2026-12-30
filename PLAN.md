@@ -24,6 +24,7 @@ SDR reradiation measurement project. The GitHub description is "SDR reradiation 
 - Docs: [README.md](README.md), [AGENTS.md](AGENTS.md), [COPYING](COPYING). `CHANGELOG.md`, `SECURITY.md`, `wiki/ROADMAP.md`, and `wiki/HANDOFF.md` are absent.
 
 ## 3. Current status
+- 2026-12-30 7:44 AM CT: pull #4 merged at `40e8b8f1`. STEP DOCS is on master. Checkout `~/SDRReradiationSpectrumAnalyzer` equals GitHub master. The earlier line that calls the STEP DOCS pull request current is retained history.
 - 2026-12-30 7:14 AM CT: pull #3 merged at `f4afc5af`. PLAN.md and the README standard sections are on master. Checkout `~/SDRReradiationSpectrumAnalyzer` equals GitHub master. SDRReradiationSpectrumAnalyzer-W2 is done.
 - 2026-12-30: this pull request adds PLAN.md and the README standard sections.
 - Master head before this plan: `e607b7bb`. After this pull request merges, `~/SDRReradiationSpectrumAnalyzer` on master carries this file.
@@ -89,6 +90,7 @@ Current pending work after pull #3, lower priority number first:
 - Renames: none recorded.
 
 ## 8. Change log of this plan
+- 2026-12-30 7:44 AM CT: consolidation phase 24: merged #3 and #4; removed none; worktrees left: none. Master is `40e8b8f1`.
 - 2026-12-30 7:14 AM CT: consolidation phase 24: merged #3; removed none; worktrees left: none. PLAN.md is on master `f4afc5af`.
 - 2026-12-30: created from live repository facts and Appendix B.1 in branch `r3/m5/docs-plan-readme`. The consolidation plan has no Appendix G draft for this repo.
 
