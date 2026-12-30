@@ -49,6 +49,7 @@ ID format SDRReradiationSpectrumAnalyzer-Wn. Priority P1-P5 ([STANDARDS_SSOT.md]
 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Consolidate to one checkout ~/SDRReradiationSpectrumAnalyzer, current on master, lane copies removed | queued | git status clean on master, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | SDRReradiationSpectrumAnalyzer-W2 |
 
 The review row above is retained history from the PLAN.md pull. The done row is the current state after pull #3.
+The first work-order table in this section, including the W1 row that names SDRReradiationSpectrumAnalyzer-W2, is retained history. The current work order is the later table in this section.
 
 Current work order after pull #3:
 
@@ -63,6 +64,8 @@ The section 5 table that follows is retained history from the PLAN.md pull. The 
 |---|---|---|---|---|
 | 1 | SDRReradiationSpectrumAnalyzer-W3 | P3 | Record a Darwin launch path, or keep the Linux binary failure | after PLAN.md is on master |
 | 2 | SDRReradiationSpectrumAnalyzer-W1 | P1 | Keep one checkout ~/SDRReradiationSpectrumAnalyzer, current on master | SDRReradiationSpectrumAnalyzer-W2 |
+
+The first pending-work table in this section is retained history. The current pending work is the later table in this section.
 
 Current pending work after pull #3, lower priority number first:
 
