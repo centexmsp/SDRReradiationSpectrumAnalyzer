@@ -201,9 +201,10 @@ The retained launch instructions above are the documented path. On 2026-12-30, `
 
 ```bash
 git clone git@github.com:centexmsp/SDRReradiationSpectrumAnalyzer.git ~/SDRReradiationSpectrumAnalyzer
-cd ~/SDRReradiationSpectrumAnalyzer
-bash SDRReradiation/bin/Release_Linux64/launch.sh
+cd ~/SDRReradiationSpectrumAnalyzer/SDRReradiation/bin/Release_Linux64
+bash launch.sh
 ```
+The 2026-12-30 Darwin run used that directory, because `launch.sh` executes `./SDRReradiation`.
 
 ## Layout
 | Path | What lives there |
