@@ -4,6 +4,8 @@
 
 ## Consolidation
 
+Phase 24 on the M5, 2026-12-30 7:44 AM CT. consolidation phase 24: merged #3 and #4; removed none; worktrees left: none. Master is `40e8b8f1`. `PLAN.md` is on master.
+
 Phase 24 on the M5, 2026-12-30 7:14 AM CT. consolidation phase 24: merged #3; removed none; worktrees left: none. Master is `f4afc5af`. `PLAN.md` is on master.
 
 Phase 24 on the M5, 2026-12-30. This pull request adds `PLAN.md` and the README standard sections. Checkout is `~/SDRReradiationSpectrumAnalyzer`. Master before this branch is `e607b7bb`. GitHub has no `main`; master is this repo's main. The Phase 17 and Phase 16 paragraphs below are retained history; `PLAN.md` is added by this branch. Consolidation links: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/STANDARDS_SSOT.md) (L1), [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md) (L3), [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/1773baaff3abee5d5c6d59b09b9035d498dae5ca/RULES.md) (L4), catalog row [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/102543425ac58bcfad9356de66264da89d0e21e2/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `SDRReradiationSpectrumAnalyzer`. Plan: [PLAN.md](PLAN.md).
