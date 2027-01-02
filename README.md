@@ -255,3 +255,4 @@ in81 (owner).
 - [ ] Related repos link back (upstream link is one-way)
 - [x] No secrets
 
+Phase 26 on the M5, 2027-01-01. This pull request adds `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md`. The Linux launch binary was not run. License file is `COPYING`.
